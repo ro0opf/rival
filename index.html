@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#fff6e3">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="태엽 대작전">
+<title>태엽 대작전</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="gl"></canvas>
+<canvas id="hud"></canvas>
+
+<div id="play" hidden>
+  <div id="top">
+    <div class="side mine"><span id="pipsA" class="pips"></span></div>
+    <div id="clock">1:40</div>
+    <div class="side foe"><span id="pipsB" class="pips"></span></div>
+  </div>
+  <div id="feed" aria-live="off"></div>
+  <div id="banner" aria-live="polite"></div>
+  <div id="toast"></div>
+  <div id="wait" hidden></div>
+  <div id="hpbox"><div id="hpnum">100</div><div id="hpbar"><i></i></div></div>
+  <div id="gunbox"><div id="ammo"><b>28</b><span>/ 28</span></div><div id="slots"></div></div>
+  <div id="touch" hidden>
+    <div id="stick"><i></i></div>
+    <button id="tFire" class="tb big">발사</button><button id="tJump" class="tb">점프</button><button id="tSlide" class="tb">슬라이딩</button>
+    <button id="tAim" class="tb">조준</button><button id="tUtil" class="tb">도구</button><button id="tSwap" class="tb">바꾸기</button><button id="tReload" class="tb">장전</button><button id="tPause" class="tb">멈춤</button>
+    <button id="tPut" class="tb big">놓기</button><button id="tDig" class="tb">부수기</button><button id="tFly" class="tb">날기</button>
+  </div>
+  <div id="bar"></div>
+</div>
+
+<main id="menu"></main>
+<div id="modal" hidden></div>
+
+<script src="js/core.js"></script>
+<script src="js/render.js"></script>
+<script src="js/world.js"></script>
+<script src="js/maps.js"></script>
+<script src="js/weapons.js"></script>
+<script src="js/models.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/fighter.js"></script>
+<script src="js/bot.js"></script>
+<script src="js/game.js"></script>
+<script src="js/net.js"></script>
+<script src="js/hud.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
